@@ -10,7 +10,7 @@ author_profile: true
   <p class="xr-home-lead">This page supports both curated entries and an automatic PDF listing. If you later upload PDF files into <span class="xr-inline-code">files/theses/</span> in this public repository, the list below can refresh automatically without requiring a new publication markdown file for each upload.</p>
   <div class="xr-button-row">
     <a class="xr-button xr-button-primary" href="#pdf-library">Open PDF library</a>
-    <a class="xr-button xr-button-secondary" href="/publications/">View citation-style entries</a>
+    <a class="xr-button xr-button-secondary" href="{{ '/publications/' | relative_url }}">View citation-style entries</a>
   </div>
 </section>
 
@@ -48,7 +48,7 @@ author_profile: true
     var target = document.getElementById("xr-pdf-library");
     if (!target) return;
 
-    var owner = "Xingran-Ruan";
+    var owner = "XRR422";
     var repo = "Xingran-Ruan.github.io";
     var path = "files/theses";
     var apiUrl = "https://api.github.com/repos/" + owner + "/" + repo + "/contents/" + path;

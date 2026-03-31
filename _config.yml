@@ -13,9 +13,9 @@ title                    : "Xingran Ruan"
 title_separator          : "-"
 name                     : &name "Xingran Ruan"
 description              : &description "Computer Science researcher and data pipeline engineer working across multimodal AI, RAG systems, and scalable ML workflows."
-url                      : https://xingran-ruan.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "Xingran-Ruan/Xingran-Ruan.github.io"
+url                      : https://xrr422.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
+baseurl                  : "/Xingran-Ruan.github.io" # the subpath of your site, e.g. "/blog"
+repository               : "XRR422/Xingran-Ruan.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.

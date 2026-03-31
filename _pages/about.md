@@ -7,11 +7,8 @@ excerpt: "Git projects, research papers, and thesis work in machine learning sys
 header:
   overlay_color: "#102331"
   overlay_filter: 0.45
-  actions:
-    - label: "View Projects"
-      url: "/projects/"
-    - label: "View Papers"
-      url: "/publications/"
+  cta_label: "View Projects"
+  cta_url: "/projects/"
 redirect_from: 
   - /about/
   - /about.html
