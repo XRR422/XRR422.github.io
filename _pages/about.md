@@ -1,90 +1,64 @@
 ---
 permalink: /
 title: "Xingran Ruan"
-author_profile: true
+layout: splash
+author_profile: false
+excerpt: "Git projects, research papers, and thesis work in machine learning systems, multimodal AI, and data pipelines."
+header:
+  overlay_color: "#102331"
+  overlay_filter: 0.45
+  actions:
+    - label: "View Projects"
+      url: "/projects/"
+    - label: "View Papers"
+      url: "/publications/"
 redirect_from: 
   - /about/
   - /about.html
+intro:
+  - excerpt: "I build practical machine learning systems around real-world data, from multimodal modelling to RAG pipelines, workflow orchestration, and distributed experimentation."
+projects_row:
+  - title: "Impact Lens Airflow"
+    excerpt: "A multi-stage RAG and long-form generation pipeline using Airflow, SQL, and Qdrant with validation and monitoring."
+    url: "https://github.com/XRR422/Impact-lens-airflow"
+    btn_label: "Open on GitHub"
+    btn_class: "btn--primary"
+  - title: "PTAS Data Labelling Tools"
+    excerpt: "Python-based research tooling for data collection, webpage extraction, and structured labelling workflows."
+    url: "https://git.ecdf.ed.ac.uk/s1823655/ptas"
+    btn_label: "Open Project"
+    btn_class: "btn--primary"
+  - title: "OOQ24 Data Pipeline"
+    excerpt: "A streaming automation pipeline integrating Microsoft Graph and MSAL to move structured data into SharePoint."
+    url: "https://git.ecdf.ed.ac.uk/s1823655/ooq24-datamanegement"
+    btn_label: "Open Project"
+    btn_class: "btn--primary"
+papers_row:
+  - title: "PhD Thesis"
+    excerpt: "Doctoral work on multimodal behaviour recognition and cognitive state modelling from real-world educational video data."
+    url: "/thesis/"
+    btn_label: "Open Thesis Page"
+    btn_class: "btn--primary"
+  - title: "MPhil Thesis"
+    excerpt: "Research on OpenMP-based loop scheduling and load balancing for parallel workloads."
+    url: "https://www.research.ed.ac.uk/files/534971113/RuanPhDLoadBalancingforParallelLoopScheduling.pdf"
+    btn_label: "Open PDF"
+    btn_class: "btn--primary"
 ---
 
-<section class="xr-home-hero">
-  <span class="xr-home-kicker">Research, Data Systems, and ML Infrastructure</span>
-  <h2>Building reliable machine learning pipelines from messy real-world data.</h2>
-  <p class="xr-home-lead">I am Xingran Ruan, a Computer Science PhD graduate from the University of Edinburgh. My work spans multimodal AI, data pipeline engineering, workflow orchestration, and distributed machine learning systems, with recent focus on RAG-based LLM pipelines and observability for long-running workflows.</p>
-  <div class="xr-button-row">
-    <a class="xr-button xr-button-primary" href="/thesis/">Browse thesis PDFs</a>
-    <a class="xr-button xr-button-secondary" href="/cv/">View CV</a>
-    <a class="xr-button xr-button-secondary" href="https://github.com/XRR422">GitHub</a>
-    <a class="xr-button xr-button-secondary" href="https://www.linkedin.com/in/xingran-ruan-7b7617198/">LinkedIn</a>
-  </div>
-  <div class="xr-stat-grid">
-    <div class="xr-stat-card">
-      <strong>1 TB+</strong>
-      <span>real-world video data workflows</span>
-    </div>
-    <div class="xr-stat-card">
-      <strong>16+ nodes</strong>
-      <span>distributed GPU experimentation</span>
-    </div>
-    <div class="xr-stat-card">
-      <strong>27%</strong>
-      <span>hallucination reduction in RAG pipeline evaluation</span>
-    </div>
-    <div class="xr-stat-card">
-      <strong>29%</strong>
-      <span>accuracy improvement in industry data-to-model workflow</span>
-    </div>
-  </div>
-</section>
+{% include feature_row id="intro" type="center" %}
 
-<section class="xr-section">
-  <h2 class="xr-section-title">Focus Areas</h2>
-  <p class="xr-section-copy">I enjoy work at the boundary between research and production: systems that have to be technically strong, operationally reliable, and useful on real data rather than idealised benchmarks.</p>
-  <div class="xr-card-grid">
-    <div class="xr-card">
-      <h3>Pipeline Engineering</h3>
-      <p>Building Python-based workflows for ingestion, preprocessing, validation, and monitoring across research and industry settings.</p>
-    </div>
-    <div class="xr-card">
-      <h3>RAG and LLM Systems</h3>
-      <p>Designing multi-stage retrieval and generation pipelines with SQL, Qdrant, validation stages, and long-form output controls.</p>
-    </div>
-    <div class="xr-card">
-      <h3>Multimodal AI</h3>
-      <p>Developing deep learning systems for behaviour recognition and cognitive state modelling using raw human video data.</p>
-    </div>
-    <div class="xr-card">
-      <h3>Distributed Compute</h3>
-      <p>Running large-scale experiments across multi-node GPU environments and improving data movement and loading efficiency.</p>
-    </div>
-  </div>
-</section>
+## Selected Git Projects
 
-<section class="xr-section">
-  <h2 class="xr-section-title">Current Work</h2>
-  <div class="xr-callout">
-    At EPCC, I developed a multi-stage Airflow-orchestrated LLM generation pipeline where retrieval, intermediate generation, validation, monitoring, and final long-form generation were handled as explicit workflow stages. The design used SQL and Qdrant to improve grounding across the whole pipeline rather than only the final answer, and introduced thread-based retrieval to improve retrieval throughput and latency.
-  </div>
-</section>
+{% include feature_row id="projects_row" %}
 
-<section class="xr-section">
-  <h2 class="xr-section-title">Selected Background</h2>
-  <div class="xr-card-grid">
-    <div class="xr-card">
-      <h3>PhD, University of Edinburgh</h3>
-      <p>Deep learning for multimodal behaviour recognition and cognitive state modelling using raw real-world human video data collected in complex educational settings.</p>
-    </div>
-    <div class="xr-card">
-      <h3>Data Scientist, eMoodie</h3>
-      <p>Built video quality filtering and automated data update pipelines using Python, Azure Blob Storage, and BlobFuse for model training workflows.</p>
-    </div>
-    <div class="xr-card">
-      <h3>Research Assistant, Edinburgh</h3>
-      <p>Developed tools for data mining, labelling, authenticated API integration, and operational data transfer into SharePoint.</p>
-    </div>
-    <div class="xr-card">
-      <h3>MPhil, Manchester</h3>
-      <p>Worked on OpenMP-based parallel loop scheduling and load balancing analysis for high-performance computing workloads.</p>
-    </div>
-  </div>
-</section>
+## Paper Work
+
+{% include feature_row id="papers_row" %}
+
+## What This Site Is For
+
+This site is now focused on two things only:
+
+* Git projects and engineering work
+* Papers, theses, and PDF-based research outputs

@@ -11,11 +11,11 @@ main:
   - title: "Home"
     url: /
 
+  - title: "Projects"
+    url: /projects/
+
   - title: "Thesis"
     url: /thesis/
 
-  - title: "Publications"
+  - title: "Papers"
     url: /publications/
-    
-  - title: "CV"
-    url: /cv/
