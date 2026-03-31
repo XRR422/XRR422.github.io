@@ -8,6 +8,8 @@
    sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
  */
 
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap");
+
 @import
     "vendor/breakpoint/breakpoint",
 
@@ -35,6 +37,7 @@
     "layout/page",
     "layout/archive",
     "layout/sidebar",
+    "xingran-custom",
 
     "vendor/font-awesome/fontawesome",
     "vendor/font-awesome/solid",

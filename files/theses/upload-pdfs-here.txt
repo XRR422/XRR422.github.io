@@ -1,0 +1,7 @@
+Place thesis PDFs in this folder.
+Example names:
+- phd-thesis.pdf
+- mphil-thesis.pdf
+- chapter-1-draft.pdf
+
+The thesis page can automatically list .pdf files from files/theses/ after they are pushed to GitHub.
