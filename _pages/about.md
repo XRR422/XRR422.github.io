@@ -1,66 +1,47 @@
 ---
 permalink: /
-title: "Data & AI Engineer"
-layout: splash
-author_profile: false
-excerpt: "Data and AI engineering across scalable pipelines, RAG systems, distributed computing, and multimodal machine learning."
-header:
-  overlay_color: "#102331"
-  overlay_filter: 0.45
-  cta_label: "Explore My Work"
-  cta_url: "/projects/"
-redirect_from: 
+title: "About"
+layout: single
+author_profile: true
+excerpt: "Xingran Ruan is a Data and AI Engineer working on scalable data pipelines, RAG systems, distributed computing, and multimodal machine learning."
+redirect_from:
   - /about/
   - /about.html
-intro:
-  - excerpt: "I am a Computer Science PhD graduate and Data & AI Engineer based in Edinburgh. I build reliable systems around real-world data—from Airflow-orchestrated RAG pipelines and AWS ETL workflows to distributed GPU experiments and multimodal behaviour modelling."
-projects_row:
-  - title: "Impact Lens Airflow"
-    excerpt: "A multi-stage RAG and long-form generation pipeline using Airflow, SQL, and Qdrant. Parallel retrieval delivered a 98% speed-up while evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs."
-    url: "https://github.com/XRR422/Impact-lens-airflow"
-    btn_label: "Open on GitHub"
-    btn_class: "btn--primary"
-  - title: "PTAS Data Labelling Tools"
-    excerpt: "Python-based research tooling for data collection, webpage extraction, and structured labelling workflows."
-    url: "https://git.ecdf.ed.ac.uk/s1823655/ptas"
-    btn_label: "Open Project"
-    btn_class: "btn--primary"
-  - title: "OOQ24 Data Pipeline"
-    excerpt: "A streaming automation pipeline integrating Microsoft Graph and MSAL to move structured data into SharePoint."
-    url: "https://git.ecdf.ed.ac.uk/s1823655/ooq24-datamanegement"
-    btn_label: "Open Project"
-    btn_class: "btn--primary"
-papers_row:
-  - title: "UKRI Research Intelligence"
-    excerpt: "Research entity extraction and topic detection from UKRI grant proposals, published on arXiv in 2026."
-    url: "https://arxiv.org/abs/2606.30304"
-    btn_label: "Read on arXiv"
-    btn_class: "btn--primary"
-  - title: "PhD Thesis"
-    excerpt: "Multimodal behaviour recognition and cognitive-state modelling over more than 1 TB of real-world video data, improving accuracy by 17% over baseline."
-    url: "/thesis/"
-    btn_label: "Open Thesis Page"
-    btn_class: "btn--primary"
-  - title: "MPhil Thesis"
-    excerpt: "Research on OpenMP-based loop scheduling and load balancing for parallel workloads."
-    url: "https://www.research.ed.ac.uk/files/534971113/RuanPhDLoadBalancingforParallelLoopScheduling.pdf"
-    btn_label: "Open PDF"
-    btn_class: "btn--primary"
 ---
 
-{% include feature_row id="intro" type="center" %}
+I am a Postdoctoral Research Associate and Application Consultant at EPCC, University of Edinburgh. I completed my PhD in Computer Science at the University of Edinburgh in 2025. My work sits at the intersection of data engineering, machine learning systems, and applied artificial intelligence.
 
-## Selected Git Projects
+My current research and engineering focus is reliable, observable AI infrastructure: workflow-orchestrated RAG and LLM systems, large-scale ETL pipelines, distributed experimentation, and multimodal modelling over real-world behavioural data.
 
-{% include feature_row id="projects_row" %}
+## Research interests
 
-## Paper Work
+- Data pipelines, workflow orchestration, and observability
+- Retrieval-augmented generation and reliable LLM systems
+- Distributed machine learning and high-performance computing
+- Multimodal AI and behavioural data modelling
 
-{% include feature_row id="papers_row" %}
+## Current work
 
-## Technical Focus
+At EPCC, I developed a multi-stage Airflow pipeline for retrieval, generation, validation, and monitoring. The system uses SQL and Qdrant in a RAG design, with parallel retrieval delivering a 98% speed-up over the original workflow. Evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs.
 
-* **Data engineering:** Python, SQL, Airflow, AWS/S3, Azure Blob Storage, Qdrant
-* **Machine learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face, DeepSpeed
-* **Distributed systems:** Slurm, Kubernetes, OpenMPI, OpenMP, multi-node GPU training
-* **Applied AI:** RAG and LLM pipelines, multimodal learning, behavioural data modelling
+I also built an incremental AWS ETL pipeline for approximately 70 GB of OpenAlex author data, including parsing, normalisation into SQLite, fuzzy search, and author disambiguation.
+
+## Selected projects
+
+{% assign selected_projects = site.portfolio | sort: "date" | reverse %}
+{% for post in selected_projects limit:3 %}
+  {% include archive-single.html %}
+{% endfor %}
+
+## Selected publications
+
+{% assign selected_publications = site.publications | sort: "date" | reverse %}
+{% for post in selected_publications limit:3 %}
+  {% include archive-single.html %}
+{% endfor %}
+
+## Background
+
+Before joining EPCC, I completed research and engineering work at the University of Edinburgh and worked part-time as a Data Scientist at eMoodie. My academic background includes a PhD in Computer Science, an MPhil in Computer Science, an MSc in Computational Mathematics, and a BSc in Applied Mathematics.
+
+My main tools include Python, SQL, Airflow, AWS, Qdrant, PyTorch, TensorFlow, Hugging Face Transformers, DeepSpeed, Slurm, Kubernetes, OpenMPI, and OpenMP.

@@ -22,7 +22,7 @@ repository               : "XRR422/XRR422.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "Xingran-Ruan.png"
   name             : "Xingran Ruan"
   pronouns         : # example: "she/her"  
   bio              : "Data & AI Engineer and Computer Science PhD building scalable pipelines, RAG systems, and distributed ML workflows."
