@@ -3,12 +3,14 @@ title: "PhD Thesis in Computer Science"
 collection: publications
 category: manuscripts
 permalink: /publication/phd-thesis
-excerpt: "Doctoral research on multimodal behaviour recognition and cognitive state modelling using raw real-world human video data."
+excerpt: "Multimodal behaviour recognition and cognitive-state modelling over more than 1 TB of real-world video data, improving accuracy by 17% over baseline."
 date: 2025-08-01
 venue: "The University of Edinburgh"
 citation: "Ruan, X. (2025). <i>PhD Thesis in Computer Science</i>. PhD thesis, The University of Edinburgh."
 ---
 
-This doctoral work focused on deep learning methods for multimodal behaviour recognition and cognitive state modelling using raw real-world human video data collected in complex educational settings. The project addressed predictive accuracy, robustness under limited-data conditions, and cross-population generalisation, while also supporting large-scale experimental workflows over more than 1 TB of video data.
+This doctoral work developed deep learning methods for multimodal behaviour recognition and cognitive-state modelling using raw real-world human video data collected in complex educational settings. The final network improved accuracy by **17% over baseline**.
+
+I also managed more than **1 TB of video data** and built the end-to-end training-data workflow for distributed GPU experiments: preprocessing, dataset transformation, cross-node transfer, efficient loading, and scheduling across more than 16 nodes.
 
 The PDF can be uploaded later to `/files/phd-thesis.pdf`.

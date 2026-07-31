@@ -11,11 +11,12 @@ redirect_from:
 
 Profile
 ======
-Computer Science PhD graduate from the University of Edinburgh with experience in data pipeline engineering, deep learning, high-performance computing, multimodal human video data analysis, and RAG-based LLM workflow design.
+Data & AI Engineer and Computer Science PhD graduate from the University of Edinburgh with experience in scalable data pipelines, workflow orchestration, RAG-based LLM systems, distributed computing, and multimodal human-video analysis.
 
 Areas of Expertise
 ======
 * Python-based data pipeline engineering
+* AWS-based ETL pipelines and S3 data ingestion
 * Workflow orchestration and monitoring
 * Data quality analysis and observability
 * SQL and database systems
@@ -25,19 +26,19 @@ Areas of Expertise
 
 Experience
 ======
-* **Postdoctoral Research Associate and Application Consultant, EPCC, UK** (Sep 2025 - Present)  
-  Built a multi-stage Airflow-orchestrated LLM generation pipeline with SQL and Qdrant-based retrieval, validation, monitoring, and long-form generation.
+* **Postdoctoral Research Associate and Application Consultant, EPCC, UK** (Sep 2025 - Present)<br>
+  Built a multi-stage Airflow-orchestrated LLM generation pipeline with SQL and Qdrant. Parallel retrieval produced a 98% speed-up; evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs. Also built an incremental AWS ETL pipeline for roughly 70 GB of OpenAlex author data.
 
-* **PhD, The University of Edinburgh, UK** (Oct 2021 - Aug 2025)  
-  Developed deep learning methods for multimodal behaviour recognition and cognitive state modelling using raw real-world human video data. Achieved a 17% accuracy improvement over baseline and supported large-scale distributed GPU experimentation.
+* **PhD Research Project, The University of Edinburgh, UK** (Oct 2021 - Aug 2025)<br>
+  Developed multimodal behaviour-recognition and cognitive-state models with a 17% accuracy improvement over baseline. Managed more than 1 TB of video data and scheduled distributed GPU experiments across more than 16 nodes.
 
-* **Data Scientist, eMoodie, UK** (Aug 2022 - Sep 2024, part-time)  
+* **Data Scientist, eMoodie, UK** (Aug 2022 - Sep 2024, part-time)<br>
   Developed Python-based video quality filtering and automated data update workflows using Azure Blob Storage and BlobFuse, contributing to a 29% improvement in model accuracy.
 
-* **Research Assistant, The University of Edinburgh, UK** (Oct 2024 - Jun 2025, part-time)  
+* **Research Assistant, The University of Edinburgh, UK** (Oct 2024 - Jun 2025, part-time)<br>
   Built Python-based data collection and labelling tools for downstream analysis and NLP workflows.
 
-* **Research Assistant, The University of Edinburgh, UK** (May 2024 - Sep 2024, part-time)  
+* **Research Assistant, The University of Edinburgh, UK** (May 2024 - Sep 2024, part-time)<br>
   Built a streaming data pipeline integrating Microsoft Graph and MSAL to automate data transfer into SharePoint.
 
 Education
@@ -59,11 +60,11 @@ Selected Grants and Awards
 Technical Skills
 ======
 * **Programming:** Python, SQL, C, MATLAB
-* **Workflow and Data Engineering:** Airflow, Microsoft Graph API, MSAL
+* **Workflow and Data Engineering:** Airflow, AWS CLI, Microsoft Graph API, MSAL
 * **Databases and Storage:** SQL databases, Qdrant, Azure Blob Storage, BlobFuse
-* **Machine Learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face Transformers, DeepSpeed ZeRO-3
+* **Machine Learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face Transformers, DeepSpeed
 * **Distributed Computing and HPC:** Slurm, Kubernetes, OpenMPI, OpenMP
-* **Data Analysis:** NumPy, Pandas, SciPy, scikit-learn, Matplotlib
+* **Data Analysis:** NumPy, Pandas, SciPy, scikit-learn
 * **Version Control:** Git
 
 Languages

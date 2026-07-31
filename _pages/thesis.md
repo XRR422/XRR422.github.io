@@ -49,7 +49,7 @@ author_profile: true
     if (!target) return;
 
     var owner = "XRR422";
-    var repo = "Xingran-Ruan.github.io";
+    var repo = "XRR422.github.io";
     var path = "files/theses";
     var apiUrl = "https://api.github.com/repos/" + owner + "/" + repo + "/contents/" + path;
 

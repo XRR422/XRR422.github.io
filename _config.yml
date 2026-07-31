@@ -9,13 +9,13 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default"
-title                    : "Xingran Ruan"
+title                    : "Xingran Ruan | Data & AI Engineer"
 title_separator          : "-"
 name                     : &name "Xingran Ruan"
-description              : &description "Computer Science researcher and data pipeline engineer working across multimodal AI, RAG systems, and scalable ML workflows."
-url                      : https://xrr422.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
-baseurl                  : "/Xingran-Ruan.github.io" # the subpath of your site, e.g. "/blog"
-repository               : "XRR422/Xingran-Ruan.github.io"
+description              : &description "Data and AI engineer building scalable data pipelines, RAG systems, distributed ML workflows, and multimodal AI."
+url                      : "https://xrr422.github.io"
+baseurl                  : ""
+repository               : "XRR422/XRR422.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -25,7 +25,7 @@ author:
   avatar           : "profile.png"
   name             : "Xingran Ruan"
   pronouns         : # example: "she/her"  
-  bio              : "Computer Science PhD graduate focused on data pipelines, multimodal AI, RAG systems, and distributed ML workflows."
+  bio              : "Data & AI Engineer and Computer Science PhD building scalable pipelines, RAG systems, and distributed ML workflows."
   location         : "Edinburgh, UK"
   employer         : "EPCC"
   uri              : # URL

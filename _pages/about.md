@@ -1,22 +1,22 @@
 ---
 permalink: /
-title: "Xingran Ruan"
+title: "Data & AI Engineer"
 layout: splash
 author_profile: false
-excerpt: "Git projects, research papers, and thesis work in machine learning systems, multimodal AI, and data pipelines."
+excerpt: "Data and AI engineering across scalable pipelines, RAG systems, distributed computing, and multimodal machine learning."
 header:
   overlay_color: "#102331"
   overlay_filter: 0.45
-  cta_label: "View Projects"
+  cta_label: "Explore My Work"
   cta_url: "/projects/"
 redirect_from: 
   - /about/
   - /about.html
 intro:
-  - excerpt: "I build practical machine learning systems around real-world data, from multimodal modelling to RAG pipelines, workflow orchestration, and distributed experimentation."
+  - excerpt: "I am a Computer Science PhD graduate and Data & AI Engineer based in Edinburgh. I build reliable systems around real-world data—from Airflow-orchestrated RAG pipelines and AWS ETL workflows to distributed GPU experiments and multimodal behaviour modelling."
 projects_row:
   - title: "Impact Lens Airflow"
-    excerpt: "A multi-stage RAG and long-form generation pipeline using Airflow, SQL, and Qdrant with validation and monitoring."
+    excerpt: "A multi-stage RAG and long-form generation pipeline using Airflow, SQL, and Qdrant. Parallel retrieval delivered a 98% speed-up while evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs."
     url: "https://github.com/XRR422/Impact-lens-airflow"
     btn_label: "Open on GitHub"
     btn_class: "btn--primary"
@@ -31,8 +31,13 @@ projects_row:
     btn_label: "Open Project"
     btn_class: "btn--primary"
 papers_row:
+  - title: "UKRI Research Intelligence"
+    excerpt: "Research entity extraction and topic detection from UKRI grant proposals, published on arXiv in 2026."
+    url: "https://arxiv.org/abs/2606.30304"
+    btn_label: "Read on arXiv"
+    btn_class: "btn--primary"
   - title: "PhD Thesis"
-    excerpt: "Doctoral work on multimodal behaviour recognition and cognitive state modelling from real-world educational video data."
+    excerpt: "Multimodal behaviour recognition and cognitive-state modelling over more than 1 TB of real-world video data, improving accuracy by 17% over baseline."
     url: "/thesis/"
     btn_label: "Open Thesis Page"
     btn_class: "btn--primary"
@@ -53,9 +58,9 @@ papers_row:
 
 {% include feature_row id="papers_row" %}
 
-## What This Site Is For
+## Technical Focus
 
-This site is now focused on two things only:
-
-* Git projects and engineering work
-* Papers, theses, and PDF-based research outputs
+* **Data engineering:** Python, SQL, Airflow, AWS/S3, Azure Blob Storage, Qdrant
+* **Machine learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face, DeepSpeed
+* **Distributed systems:** Slurm, Kubernetes, OpenMPI, OpenMP, multi-node GPU training
+* **Applied AI:** RAG and LLM pipelines, multimodal learning, behavioural data modelling

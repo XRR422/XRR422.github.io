@@ -8,4 +8,4 @@ venue: "University of Edinburgh"
 link: "https://git.ecdf.ed.ac.uk/s1823655/ptas"
 ---
 
-This project supported research data collection and labelling from university webpages under official authorisation. The tooling improved the consistency and speed of acquisition, preprocessing, and structured labelling for downstream topic and NLP analysis.
+This project supported research data collection and structured labelling from university webpages under official authorisation. I built Python tools for acquisition, extraction, preprocessing, and labelling, improving the efficiency and consistency of downstream topic analysis and NLP workflows.

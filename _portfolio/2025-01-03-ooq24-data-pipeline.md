@@ -8,4 +8,4 @@ venue: "University of Edinburgh"
 link: "https://git.ecdf.ed.ac.uk/s1823655/ooq24-datamanegement"
 ---
 
-This project automated operational data movement into SharePoint using authenticated API access. It focused on reducing manual handling and making recurring data transfer more consistent and reliable in a research workflow.
+This streaming workflow uses Microsoft Graph and MSAL-authenticated API access to move tabular data into SharePoint automatically. It reduces manual handling and makes recurring data storage and access more consistent in an operational research setting.
