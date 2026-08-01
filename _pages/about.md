@@ -26,17 +26,17 @@ At EPCC, I developed a multi-stage Airflow pipeline for retrieval, generation, v
 
 I also built an incremental AWS ETL pipeline for approximately 70 GB of OpenAlex author data, including parsing, normalisation into SQLite, fuzzy search, and author disambiguation.
 
-## Selected projects
+<h2 id="projects">Projects</h2>
 
-{% assign selected_projects = site.portfolio | sort: "date" | reverse %}
-{% for post in selected_projects limit:3 %}
+{% assign all_projects = site.portfolio | sort: "date" | reverse %}
+{% for post in all_projects %}
   {% include archive-single.html %}
 {% endfor %}
 
-## Selected publications
+<h2 id="publications">Papers and theses</h2>
 
-{% assign selected_publications = site.publications | sort: "date" | reverse %}
-{% for post in selected_publications limit:3 %}
+{% assign all_publications = site.publications | sort: "date" | reverse %}
+{% for post in all_publications %}
   {% include archive-single.html %}
 {% endfor %}
 
