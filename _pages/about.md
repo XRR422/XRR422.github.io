@@ -20,6 +20,13 @@ My current research and engineering focus is reliable, observable AI infrastruct
 - Distributed machine learning and high-performance computing
 - Multimodal AI and behavioural data modelling
 
+## Technical stack
+
+- **Programming and data:** Python, SQL, NumPy, Pandas, SciPy, scikit-learn
+- **Data engineering:** Airflow, AWS, S3, SQLite, Qdrant, Azure Blob Storage, Microsoft Graph API
+- **Machine learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face Transformers, DeepSpeed
+- **Distributed computing:** Slurm, Kubernetes, OpenMPI, OpenMP, multi-node GPU training
+
 ## Current work
 
 At EPCC, I developed a multi-stage Airflow pipeline for retrieval, generation, validation, and monitoring. The system uses SQL and Qdrant in a RAG design, with parallel retrieval delivering a 98% speed-up over the original workflow. Evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs.
@@ -39,9 +46,3 @@ I also built an incremental AWS ETL pipeline for approximately 70 GB of OpenAlex
 {% for post in all_publications %}
   {% include archive-single.html %}
 {% endfor %}
-
-## Background
-
-Before joining EPCC, I completed research and engineering work at the University of Edinburgh and worked part-time as a Data Scientist at eMoodie. My academic background includes a PhD in Computer Science, an MPhil in Computer Science, an MSc in Computational Mathematics, and a BSc in Applied Mathematics.
-
-My main tools include Python, SQL, Airflow, AWS, Qdrant, PyTorch, TensorFlow, Hugging Face Transformers, DeepSpeed, Slurm, Kubernetes, OpenMPI, and OpenMP.
