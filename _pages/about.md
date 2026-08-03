@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "About"
+title: "Who I Am"
 layout: single
 author_profile: true
 excerpt: "Xingran Ruan is a Data and AI Engineer working on scalable data pipelines, RAG systems, distributed computing, and multimodal machine learning."
@@ -13,7 +13,7 @@ I am a Postdoctoral Research Associate and Application Consultant at EPCC, Unive
 
 My current research and engineering focus is reliable, observable AI infrastructure: workflow-orchestrated RAG and LLM systems, large-scale ETL pipelines, distributed experimentation, and multimodal modelling over real-world behavioural data.
 
-## Research interests
+## Research Areas and Interests
 
 - Data pipelines, workflow orchestration, and observability
 - Retrieval-augmented generation and reliable LLM systems
@@ -27,7 +27,9 @@ My current research and engineering focus is reliable, observable AI infrastruct
 - **Machine learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face Transformers, DeepSpeed
 - **Distributed computing:** Slurm, Kubernetes, OpenMPI, OpenMP, multi-node GPU training
 
-<h2 id="projects">Projects</h2>
+<h2 id="projects">Selected Project Contributions and Impact</h2>
+
+The summaries below describe my technical contributions within each broader research or engineering project.
 
 {% assign all_projects = site.portfolio | sort: "date" | reverse %}
 {% for post in all_projects %}
