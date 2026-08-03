@@ -1,9 +1,9 @@
 ---
 title: "PTAS Data Tools"
-excerpt: "Python tooling for webpage-based data collection, structured labelling, and downstream analysis support."
+excerpt: "Python tools for authorised collection of university webpage data, content extraction, preprocessing, and structured labelling. The workflow improved the efficiency and consistency of data preparation for topic analysis and downstream NLP research."
 collection: portfolio
 permalink: /project/ptas-data-tools/
-date: 2025-01-02
+date: 2024-10-01
 venue: "University of Edinburgh"
 link: "https://git.ecdf.ed.ac.uk/s1823655/ptas"
 ---

@@ -27,22 +27,24 @@ My current research and engineering focus is reliable, observable AI infrastruct
 - **Machine learning:** PyTorch, TensorFlow, ONNX Runtime, Hugging Face Transformers, DeepSpeed
 - **Distributed computing:** Slurm, Kubernetes, OpenMPI, OpenMP, multi-node GPU training
 
-## Current work
-
-At EPCC, I developed a multi-stage Airflow pipeline for retrieval, generation, validation, and monitoring. The system uses SQL and Qdrant in a RAG design, with parallel retrieval delivering a 98% speed-up over the original workflow. Evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs.
-
-I also built an incremental AWS ETL pipeline for approximately 70 GB of OpenAlex author data, including parsing, normalisation into SQLite, fuzzy search, and author disambiguation.
-
 <h2 id="projects">Projects</h2>
 
 {% assign all_projects = site.portfolio | sort: "date" | reverse %}
 {% for post in all_projects %}
-  {% include archive-single.html %}
+<article class="xr-project-entry">
+  <h3>{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
+  <p class="xr-project-meta">{{ post.venue }} · {{ post.date | date: "%Y" }}</p>
+  {{ post.excerpt | markdownify }}
+</article>
 {% endfor %}
 
 <h2 id="publications">Papers and theses</h2>
 
 {% assign all_publications = site.publications | sort: "date" | reverse %}
+<ol class="xr-reference-list">
 {% for post in all_publications %}
-  {% include archive-single.html %}
+  <li>
+    {{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+  </li>
 {% endfor %}
+</ol>

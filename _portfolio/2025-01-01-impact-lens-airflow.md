@@ -1,10 +1,10 @@
 ---
 title: "Impact Lens Airflow"
-excerpt: "Airflow-orchestrated RAG pipeline that accelerated retrieval by 98% and reduced hallucination by 27%."
+excerpt: "At EPCC, I built an Airflow-orchestrated RAG and long-form generation pipeline using SQL and Qdrant. Parallel retrieval accelerated the workflow by 98%; evaluation showed 27% fewer hallucinations and 31% fewer over-confident outputs. I also developed an incremental AWS ETL pipeline for approximately 70 GB of OpenAlex author data, with SQLite normalisation, fuzzy search, and author disambiguation."
 collection: portfolio
 permalink: /project/impact-lens-airflow/
-date: 2025-01-01
-venue: "GitHub"
+date: 2025-09-01
+venue: "EPCC"
 link: "https://github.com/XRR422/Impact-lens-airflow"
 ---
 
