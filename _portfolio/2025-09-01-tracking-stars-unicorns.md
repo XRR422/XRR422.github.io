@@ -1,14 +1,13 @@
 ---
-title: "Tracking Stars and Unicorns: Research Topic and Author Data Infrastructure"
-excerpt: "My contribution focused on topic-extraction data infrastructure. I developed an incremental AWS ETL pipeline for approximately 70 GB of OpenAlex author data, including Python-based ingestion, SQLite normalisation, fuzzy author search, and author disambiguation."
+title: "Tracking Stars and Unicorns: UKRI Research Intelligence Platform"
+excerpt: >-
+  <strong>My contribution:</strong> I engineered data and analytics infrastructure connecting UKRI Gateway to Research records with OpenAlex. I developed GPU inference and model-evaluation workflows for entity extraction and research-topic classification, alongside an incremental AWS ETL pipeline processing approximately 70 GB of OpenAlex author data. I also created researcher-level portfolio datasets and statistical analyses across funding councils and career stages.
 collection: portfolio
 permalink: /project/tracking-stars-and-unicorns/
 date: 2025-09-01
 venue: "EPCC"
 ---
 
-Tracking Stars and Unicorns is a research project involving topic extraction and large-scale scholarly data.
+I engineered data and analytics infrastructure connecting UKRI Gateway to Research records with OpenAlex. I developed GPU inference and model-evaluation workflows for entity extraction and research-topic classification, alongside an incremental AWS ETL pipeline processing approximately **70 GB of OpenAlex author data**.
 
-My contribution was to build an AWS-based ETL pipeline for approximately **70 GB of OpenAlex author data** across yearly updates. Using Python, the pipeline parses existing data folders, incrementally processes newly updated folders, and normalises author records into SQLite tables for downstream topic-analysis and querying workflows.
-
-I also developed tools for author search, fuzzy lookup, and disambiguation, improving the reliability of matching researchers to OpenAlex records.
+The pipeline included Python and SQL ingestion, relational data modelling, fuzzy candidate search, and researcher disambiguation. I also created researcher-level portfolio datasets and statistical analyses across funding councils and career stages, transforming large-scale raw data into reproducible features and decision-ready insights.
