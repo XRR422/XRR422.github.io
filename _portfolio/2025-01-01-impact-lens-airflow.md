@@ -6,7 +6,7 @@ collection: portfolio
 permalink: /project/impact-lens-airflow/
 date: 2025-09-02
 venue: "EPCC"
-link: "https://github.com/XRR422/Impact-lens-airflow"
+link: "https://github.com/XRR422/Verified-RAG-based-LLM-Long-form-Generation"
 ---
 
 I helped design and implement a monitored multi-agent RAG workflow that replaced the original single-pass LLM assessment. The system first generates broad, recall-oriented evidence judgements, then checks each proposed impact claim through a meta-monitoring layer.
