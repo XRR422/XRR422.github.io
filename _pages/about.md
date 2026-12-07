@@ -3,7 +3,7 @@ permalink: /
 title: "Who I Am"
 layout: single
 author_profile: true
-excerpt: "Xingran Ruan is a Data and AI Engineer working on scalable data pipelines, RAG systems, distributed computing, and multimodal machine learning."
+excerpt: "Xingran Ruan is a Data and AI Engineer working on research intelligence, GAT and Markov models, author disambiguation, research-to-patent matching, and reliable AI systems."
 redirect_from:
   - /about/
   - /about.html
@@ -11,13 +11,15 @@ redirect_from:
 
 I am a Postdoctoral Research Associate and Application Consultant at EPCC, University of Edinburgh. I completed my PhD in Computer Science at the University of Edinburgh in 2025. My work sits at the intersection of data engineering, machine learning systems, and applied artificial intelligence.
 
-My current research and engineering focus is reliable, observable AI infrastructure: workflow-orchestrated RAG and LLM systems, large-scale ETL pipelines, distributed experimentation, and multimodal modelling over real-world behavioural data.
+My current work spans reliable AI infrastructure and research intelligence: workflow-orchestrated RAG and LLM systems, large-scale ETL pipelines, graph learning and Markov models of researcher trajectories, and entity resolution across research and patent databases.
 
 ## Research Areas and Interests
 
 - Data pipelines, workflow orchestration, and observability
 - Retrieval-augmented generation and reliable LLM systems
 - Distributed machine learning and high-performance computing
+- Graph attention networks and Markov models for researcher trajectories
+- Author disambiguation and research-to-patent record linkage
 - Multimodal AI and behavioural data modelling
 
 ## Technical stack
@@ -34,7 +36,7 @@ The summaries below describe my technical contributions within each broader rese
 {% assign all_projects = site.portfolio | sort: "date" | reverse %}
 {% for post in all_projects %}
 <article class="xr-project-entry">
-  <h3>{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
+  <h3>{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}<a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endif %}</h3>
   <p class="xr-project-meta">{{ post.venue }} · {{ post.date | date: "%Y" }}</p>
   {{ post.excerpt | markdownify }}
 </article>
